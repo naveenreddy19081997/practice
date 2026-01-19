@@ -1,0 +1,17 @@
+version: "3.8"
+
+services:
+  nexus:
+    image: sonatype/nexus3
+    container_name: nexus3
+
+    volumes:
+      - nexus-data:/nexus-data
+
+volumes:
+  nexus-data:
+    external: true
+
+
+
+# suppose if you have created volume outside , use above 
